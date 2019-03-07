@@ -1335,4 +1335,25 @@ type Mobile struct{
 
 A struct Mobile is declared in which the type Product is embedded. The type Product is an implementation of the Information interface, the type Mobile is also an implementation of the Information interface. All fields and methods defined in the Type Product types are also available in the Mobile type. In addition to the embedded type of Product, the Mobile struct p
 
+## Method Overriding
+
+Since any user-defined type can implement any interface, method calls against an interface value are polymorphic in nature. The userdefined type in this relationship is often called a concrete type, since interface values have no concrete behavior without the implementation of the stored user-defined value.
+
+```go
+func (mob Mobile) Attributes(){
+  mob.Product.Attributes()
+  fmt.Println("\nDisplay Features:")
+  for _, key := range mob.DisplayFeatures{
+    fmt.Println(key)    
+  }
+  fmt.Println("\nProcessor Features:")
+  for _, key := range mob.ProcessorFeatures{
+    fmt.Println(key)    
+  }
+}
+```
+
+The Mobile struct is a concrete implementation of the Information interface than an Product type. The Product type is defined for type embedding for making a more concrete implementation of the Information interface, like the Mobile struct. At this moment, the Mobile struct uses the methods that were defined in the Product struct. Because the Mobile struct is more of a concrete implementation, it might have its own implementations for its methods. Here the Mobile struct might need to override the methods defined in the Product struct to provide extra functionalities.
+
+
 
