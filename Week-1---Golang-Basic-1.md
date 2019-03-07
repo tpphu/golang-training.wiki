@@ -894,8 +894,9 @@ func main() {
 }
 ```
 
-# References:
+# Source and Credit:
 
+- http://www.golangprograms.com
 - https://github.com/quii/learn-go-with-tests
 - https://github.com/GoesToEleven/GolangTraining
-- 
+
