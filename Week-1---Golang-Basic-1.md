@@ -535,17 +535,17 @@ The example below will output "Japan" if the X is 100:
 package main
  
 import (
-	"fmt"
+  "fmt"
 )
  
 func main() {
-	x := 100
+  x := 100
  
-	if x == 100 {
-		fmt.Println("Japan")
-	} else {
-		fmt.Println("Canada")
-	}
+  if x == 100 {
+    fmt.Println("Japan")
+  } else {
+    fmt.Println("Canada")
+  }
 }
 ```
 
@@ -571,19 +571,19 @@ The example below will output "Japan" if the X is 100:
 package main
  
 import (
-	"fmt"
+  "fmt"
 )
  
 func main() {
-	x := 100
+  x := 100
  
-	if x == 50 {
-		fmt.Println("Germany")
-	} else if x == 100 {
-		fmt.Println("Japan")
-	} else {
-		fmt.Println("Canada")
-	}
+  if x == 50 {
+    fmt.Println("Germany")
+  } else if x == 100 {
+    fmt.Println("Japan")
+  } else {
+    fmt.Println("Canada")
+  }
 }
 ```
 
@@ -605,13 +605,13 @@ The example below will output "Germany" if the X is 100:
 package main
  
 import (
-	"fmt"
+  "fmt"
 )
  
 func main() {
-	if x := 100; x == 100 {
-		fmt.Println("Germany")
-	}
+  if x := 100; x == 100 {
+    fmt.Println("Germany")
+  }
 }
 ```
 
@@ -631,27 +631,27 @@ Consider the following example, which display a different message for particular
 package main
  
 import (
-	"fmt"
-	"time"
+  "fmt"
+  "time"
 )
  
 func main() {
-	today := time.Now()
+  today := time.Now()
  
-	switch today.Day() {
-	case 5:
-		fmt.Println("Today is 5th. Clean your house.")
-	case 10:
-		fmt.Println("Today is 10th. Buy some wine.")
-	case 15:
-		fmt.Println("Today is 15th. Visit a doctor.")
-	case 25:
-		fmt.Println("Today is 25th. Buy some food.")
-	case 31:
-		fmt.Println("Party tonight.")
-	default:
-		fmt.Println("No information available for that day.")
-	}
+  switch today.Day() {
+  case 5:
+    fmt.Println("Today is 5th. Clean your house.")
+  case 10:
+    fmt.Println("Today is 10th. Buy some wine.")
+  case 15:
+    fmt.Println("Today is 15th. Visit a doctor.")
+  case 25:
+    fmt.Println("Today is 25th. Buy some food.")
+  case 31:
+    fmt.Println("Party tonight.")
+  default:
+    fmt.Println("No information available for that day.")
+  }
 }
 ```
 
@@ -665,24 +665,24 @@ The `switch with multiple case` line statement is used to select common block of
 package main
  
 import (
-	"fmt"
-	"time"
+  "fmt"
+  "time"
 )
  
 func main() {
-	today := time.Now()
-	var t int = today.Day()
+  today := time.Now()
+  var t int = today.Day()
  
-	switch t {
-	case 5, 10, 15:
-		fmt.Println("Clean your house.")
-	case 25, 26, 27:
-		fmt.Println("Buy some food.")
-	case 31:
-		fmt.Println("Party tonight.")
-	default:
-		fmt.Println("No information available for that day.")
-	}
+  switch t {
+  case 5, 10, 15:
+    fmt.Println("Clean your house.")
+  case 25, 26, 27:
+    fmt.Println("Buy some food.")
+  case 31:
+    fmt.Println("Party tonight.")
+  default:
+    fmt.Println("No information available for that day.")
+  }
 }
 ```
 
@@ -694,31 +694,31 @@ The `fallthrough` keyword used to force the execution flow to fall through the s
 package main
  
 import (
-	"fmt"
-	"time"
+  "fmt"
+  "time"
 )
  
 func main() {
-	today := time.Now()
+  today := time.Now()
  
-	switch today.Day() {
-	case 5:
-		fmt.Println("Clean your house.")
-		fallthrough
-	case 10:
-		fmt.Println("Buy some wine.")
-		fallthrough
-	case 15:
-		fmt.Println("Visit a doctor.")
-		fallthrough
-	case 25:
-		fmt.Println("Buy some food.")
-		fallthrough
-	case 31:
-		fmt.Println("Party tonight.")
-	default:
-		fmt.Println("No information available for that day.")
-	}
+  switch today.Day() {
+  case 5:
+    fmt.Println("Clean your house.")
+    fallthrough
+  case 10:
+    fmt.Println("Buy some wine.")
+    fallthrough
+  case 15:
+    fmt.Println("Visit a doctor.")
+    fallthrough
+  case 25:
+    fmt.Println("Buy some food.")
+    fallthrough
+  case 31:
+    fmt.Println("Party tonight.")
+  default:
+    fmt.Println("No information available for that day.")
+  }
 }
 ```
 
@@ -730,25 +730,25 @@ The `case` statement can also used with conditional operators.
 package main
  
 import (
-	"fmt"
-	"time"
+  "fmt"
+  "time"
 )
  
 func main() {
-	today := time.Now()
+  today := time.Now()
  
-	switch {
-	case today.Day() < 5:
-		fmt.Println("Clean your house.")
-	case today.Day() <= 10:
-		fmt.Println("Buy some wine.")
-	case today.Day() > 15:
-		fmt.Println("Visit a doctor.")
-	case today.Day() == 25:
-		fmt.Println("Buy some food.")
-	default:
-		fmt.Println("No information available for that day.")
-	}
+  switch {
+  case today.Day() < 5:
+    fmt.Println("Clean your house.")
+  case today.Day() <= 10:
+    fmt.Println("Buy some wine.")
+  case today.Day() > 15:
+    fmt.Println("Visit a doctor.")
+  case today.Day() == 25:
+    fmt.Println("Buy some food.")
+  default:
+    fmt.Println("No information available for that day.")
+  }
 }
 ```
 
@@ -760,23 +760,23 @@ The `switch` keyword may be immediately followed by a simple initialization stat
 package main
  
 import (
-	"fmt"
-	"time"
+  "fmt"
+  "time"
 )
  
 func main() {
-	switch today := time.Now(); {
-	case today.Day() < 5:
-		fmt.Println("Clean your house.")
-	case today.Day() <= 10:
-		fmt.Println("Buy some wine.")
-	case today.Day() > 15:
-		fmt.Println("Visit a doctor.")
-	case today.Day() == 25:
-		fmt.Println("Buy some food.")
-	default:
-		fmt.Println("No information available for that day.")
-	}
+  switch today := time.Now(); {
+  case today.Day() < 5:
+    fmt.Println("Clean your house.")
+  case today.Day() <= 10:
+    fmt.Println("Buy some wine.")
+  case today.Day() > 15:
+    fmt.Println("Visit a doctor.")
+  case today.Day() == 25:
+    fmt.Println("Buy some food.")
+  default:
+    fmt.Println("No information available for that day.")
+  }
 }
 ```
 
@@ -803,23 +803,23 @@ import "fmt"
  
 func main() {
  
-	k := 1
-	for ; k <= 10; k++ {
-		fmt.Println(k)
-	}
+  k := 1
+  for ; k <= 10; k++ {
+    fmt.Println(k)
+  }
  
-	k = 1
-	for k <= 10 {
-		fmt.Println(k)
-		k++
-	}
+  k = 1
+  for k <= 10 {
+    fmt.Println(k)
+    k++
+  }
  
-	for k := 1; ; k++ {
-		fmt.Println(k)
-		if k == 10 {
-			break
-		}
-	}
+  for k := 1; ; k++ {
+    fmt.Println(k)
+    if k == 10 {
+      break
+    }
+  }
 }
 ```
 
@@ -834,21 +834,21 @@ import "fmt"
  
 func main() {
  
-	// Example 1
-	strDict := map[string]string{"Japan": "Tokyo", "China": "Beijing", "Canada": "Ottawa"}
-	for index, element := range strDict {
-		fmt.Println("Index :", index, " Element :", element)
-	}
+  // Example 1
+  strDict := map[string]string{"Japan": "Tokyo", "China": "Beijing", "Canada": "Ottawa"}
+  for index, element := range strDict {
+    fmt.Println("Index :", index, " Element :", element)
+  }
  
-	// Example 2
-	for key := range strDict {
-		fmt.Println(key)
-	}
+  // Example 2
+  for key := range strDict {
+    fmt.Println(key)
+  }
  
-	// Example 3
-	for _, value := range strDict {
-		fmt.Println(value)
-	}
+  // Example 3
+  for _, value := range strDict {
+    fmt.Println(value)
+  }
 }
 ```
 
@@ -865,9 +865,9 @@ package main
 import "fmt"
  
 func main() {
-	for range "Hello" {
-		fmt.Println("Hello")
-	}
+  for range "Hello" {
+    fmt.Println("Hello")
+  }
 }
 ```
 
@@ -883,14 +883,14 @@ package main
 import "fmt"
  
 func main() {
-	i := 5
-	for {
-		fmt.Println("Hello")
-		if i == 10 {
-			break
-		}
-		i++
-	}
+  i := 5
+  for {
+    fmt.Println("Hello")
+    if i == 10 {
+      break
+    }
+    i++
+  }
 }
 ```
 
