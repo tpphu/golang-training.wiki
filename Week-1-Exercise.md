@@ -49,7 +49,7 @@ For just reading the last element of a slice:
 sl[len(sl)-1]
 ```
 
-> So we really don't need to create a wheel for this, but in other way to think about readable code, we could consider this function
+> So we really don't need to reinvent the wheel for this, but in other way to think about readable code, we could consider this function
 
 ```go
 func Last(arr interface{}) interface{} {
