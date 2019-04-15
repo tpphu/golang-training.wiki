@@ -1,4 +1,3 @@
-Welcome to the golang-trainning wiki!
 # Golang for Backend Developer
 
 ## About the instructor
