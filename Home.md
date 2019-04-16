@@ -2,7 +2,7 @@
 
 ## About the instructor
 
-**Phu, Tran Phong**
+**[Phu, Tran Phong](https://www.linkedin.com/in/tpphu/)**
 Developer and Instructor
 
 I'm Phu, I'm a developer with a passion for teaching. I'm instructor at Nordic Coder, teaching many courses about backend and frontend such as Golang/Nodejs/PHP, ES/MySQL and Reactjs/Angular. I've helped students learn to code, improve their skills. I've been invited/collaberated by companies such as ABC, Grab VN to build the courses for training their employees.
