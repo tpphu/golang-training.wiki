@@ -1,1 +1,1 @@
-ⓒ 2019 @tpphu and NordictCoder
+ⓒ 2019 Phú, Trần Phong & NordictCoder
