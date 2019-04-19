@@ -1,1 +1,1 @@
-(C) 2018 phutp
+ⓒ 2019 [Phú, Trần Phong](https://www.linkedin.com/in/tpphu/) & [NordicCoder](https://nordiccoder.com/)
