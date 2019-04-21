@@ -43,6 +43,7 @@ After finishing this course, students will be able to learn how to:
 - Error handling in Go
 - Pipeline programming in Go
 - How Go runs in single CPU and multiple CPUs
+- Working with database/mysql
 - Strategy to watch scripting/job
 - Exercise: building a crawler
 - Exercise: following TDD and HTPP mock test
