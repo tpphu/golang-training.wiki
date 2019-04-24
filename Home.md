@@ -46,7 +46,7 @@ After finishing this course, students will be able to learn how to:
 - Working with database/mysql
 - Strategy to watch scripting/job
 - Exercise: building a crawler
-- Exercise: following TDD and HTPP mock test
+- Exercise: following TDD and HTTP mock test
 - Guide to setting up Docker/Laradock to install MySQL
 
 #### Topic 3
