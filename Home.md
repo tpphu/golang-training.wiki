@@ -30,24 +30,25 @@ After finishing this course, students will be able to learn how to:
 - Overview on the fastest growing language and why we should learn Golang
 - Set up environments & code organization
 - Go characteristics and principles
+- How Go runs in single CPU and multiple CPUs
 - Reflection and Go's reflect package
 - Exercise: converting CSV to YAML using pointer
-- Exercise: cloning Lodash to deep dive into Go
+- Exercise: cloning Lodash/Underscore to deep dive into Go
 - Exercise: practising TDD methodology
 
 
 #### Topic 2
 
-- Diving into Golang by designing a scripting/job 
+- Pointer in Go
 - Discover goroutines, channel, defer, panic, recover
 - Error handling in Go
 - Pipeline programming in Go
-- How Go runs in single CPU and multiple CPUs
 - Working with database/mysql
+- Diving into Golang by designing a scripting/job 
 - Strategy to watch scripting/job
+- Guide to setting up Docker/Laradock to install MySQL
 - Exercise: building a crawler
 - Exercise: following TDD and HTTP mock test
-- Guide to setting up Docker/Laradock to install MySQL
 
 #### Topic 3
 
