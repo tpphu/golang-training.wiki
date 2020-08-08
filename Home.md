@@ -26,40 +26,39 @@ After finishing this course, students will be able to learn how to:
 
 #### Topic 1
 
-- An Introduction to Programming with Go and TDD
+- An introduction to Programming with Go and TDD
 - Overview on the fastest growing language and why we should learn Golang
 - Set up environments & code organization
-- Go characteristics and principles
+- Language mechanics: syntax, data structure, pointer
 - How Go runs in single CPU and multiple CPUs
-- Reflection and Go's reflect package
-- Exercise: converting CSV to YAML using pointer
-- Exercise: cloning Lodash/Underscore to deep dive into Go
-- Exercise: practicing TDD methodology
-
+- Practicing TDD methodology
+- Exercise: building an auto increment number and issues with multiple-CPU problems to learn about data-race
+- Homework: converting CSV to YAML using pointer
 
 #### Topic 2
 
-- Pointer in Go
 - Discover goroutines, channel, defer, panic, recover
 - Error handling in Go
-- Pipeline programming in Go
-- Working with database/mysql
-- Diving into Golang by designing a scripting/job 
-- Strategy to watch scripting/job
-- Guide to setting up Docker/Laradock to install MySQL
-- Exercise: building a crawler
-- Exercise: following TDD and HTTP mock test
+- Golang context
+- Golang reflect
+- A guide to setting up Docker/Laradock to install MySQL
+- Working with database/Mysql
+- DB connection pool
+- Exercise: CURD with Gorm
+- Homework: write Unit Test and learn about mock test for DB
 
 #### Topic 3
 
 - Diving into Golang by designing a RESTful API 
 - CRUD service using Go with Gin/Echo framework
-- Login and JWT Authentication
 - HTTP Protocol, Cookie, Session
 - Load Balancing with Nginx, high performance, and scalability
-- Exercise: building a note service for Todo MVC application
-- Exercise: building an auto increment number and issues with multiple-CPU problems.
-- Exercise: writing Unit Testing Code and DB mock test
+- Working with database/Mongodb
+- API caching, validation
+- JSON Encode/Decode
+- Exercise 1: build a note service for Todo MVC application using Mongodb
+- Exercise 2: build a Voucher service to learn about DB isolation
+- Homework: write Unit Test and learn about mock test for HTTP
 
 #### Topic 4
 
@@ -67,18 +66,20 @@ After finishing this course, students will be able to learn how to:
 - RPC, GRPC and benefits from GRPC
 - How to design a new system with GRPC 
 - How to integrate GRPC to an existing system
-- Exercise: using GRPC to refactor note service from topic 2
-- Exercise: API caching, DB connection pool
-- Exercise: writing a Voucher service
+- An introduction to Service Discovery with Consul
+- Exercise 1: refactor note service from `topic 3` to GRPC
+- Exercise 2: write a client call to note service base on Service Discovery design
+- Homework: discovery Kafka to learn about Event-driven architecture
 
 #### Topic 5
 
-- Understand about string operations and UTF8 encoding in Go
 - Best practices to develop a project with Go & final project
 - CI/CD, logging and monitoring on Production environment with ELK stack
 - Deploy a CI/CD for note services with Jenkins/K8S
 - Overview and requirements of the Final Project 
 - Review and feedback on the course
+- Exercise: Apply CI/DC to `topic 3`
+- Homework: Apply Elasicsearch APM to `topic 3`
 
 #### Topic 6
 
